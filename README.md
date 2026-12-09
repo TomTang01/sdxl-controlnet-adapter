@@ -12,6 +12,7 @@ This project trains an adapter for the official SD1.5 Pose Controlnet to SDXL. T
 
 ## Structure
 
+```text
 sd-txt2img/
     ├── README.md                    this file
     ├── .venv/
@@ -77,6 +78,7 @@ sd-txt2img/
     ├── SD1.5_ControlNet.ipynb       notebook playground for generating sd1.5 images using a controlnet one at a time. Modified from SD1.5.ipynb.
     ├── SDXL_ControlNet.ipynb        notebook playground for generating sdxl images using a controlnet one at a time. Modified from SDXL.ipynb.
     └── SDXL_SD15ControlNet_adapter.ipynb  notebook playground for generating sdxl images using the SD1.5 OpenPose ControlNet + adapter, one at a time.
+```
 
 
 ## Code

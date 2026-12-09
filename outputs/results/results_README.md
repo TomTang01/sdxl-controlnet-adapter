@@ -1,5 +1,6 @@
 **Structure**:
 
+```text
 results/
 ├── results_README.md            this file
 ├── 3.2_detector_ceiling.md      results for how well the detector reads the 32 original COCO photos
@@ -10,6 +11,7 @@ results/
 ├── 3.4_strength_calibration/    adapter strength choice contact sheet
 ├── 3.4_eval.md                  Sec. 3.4 results: base + 5 SDXL fine-tunes (made by run_eval_3.4.py)
 └── 3.4_eval/                    Sec. 3.4 results' CSVs and example sheets
+```
 
 
 **Detail Descriptions**:
