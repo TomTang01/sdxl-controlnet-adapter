@@ -1,0 +1,35 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# --- Large data: downloaded photos, prepared latents ---
+data/
+
+# --- Models: keep only the trained adapter and the latent map (README refers to them) ---
+models/*
+!models/adapter_3.4/
+models/adapter_3.4/*
+!models/adapter_3.4/latent_map.safetensors
+!models/adapter_3.4/latent_map.json
+!models/adapter_3.4/main/
+models/adapter_3.4/main/*
+!models/adapter_3.4/main/adapter_last.safetensors
+!models/adapter_3.4/main/val_baselines.json
+
+# --- Outputs: keep only the result reports (generated images are ~1.3 GB) ---
+outputs/*
+!outputs/results/

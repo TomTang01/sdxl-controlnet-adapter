@@ -1,0 +1,486 @@
+[22:19:43] === run 'main': 20000 steps, lr 0.0001, accum 4, start zero, unet fp8 False, device NVIDIA GeForce RTX 3070 Ti Laptop GPU
+[22:19:44] data: 4000 train / 200 val photos at 768x1152
+[22:19:54] models loaded in 10 s; adapter 7.0 M trainable parameters; VRAM 5.7 GB
+[22:20:21] validation baselines (27 s): off 0.13649, linear map 0.13694
+[22:21:17] ControlNet-off sample images in 56 s
+[22:21:57] step 50/20000  loss 0.1266  0.79 s/step  peak VRAM 6.4 GB  ~4.4 h left
+[22:22:37] step 100/20000  loss 0.1172  0.80 s/step  peak VRAM 6.4 GB  ~4.4 h left
+[22:23:18] step 150/20000  loss 0.1548  0.82 s/step  peak VRAM 6.4 GB  ~4.5 h left
+[22:23:59] step 200/20000  loss 0.1118  0.83 s/step  peak VRAM 6.4 GB  ~4.6 h left
+[22:24:42] step 250/20000  loss 0.1656  0.85 s/step  peak VRAM 6.4 GB  ~4.7 h left
+[22:25:25] step 300/20000  loss 0.1463  0.87 s/step  peak VRAM 6.4 GB  ~4.7 h left
+[22:26:09] step 350/20000  loss 0.1398  0.87 s/step  peak VRAM 6.4 GB  ~4.8 h left
+[22:26:53] step 400/20000  loss 0.1390  0.88 s/step  peak VRAM 6.4 GB  ~4.8 h left
+[22:27:37] step 450/20000  loss 0.1477  0.90 s/step  peak VRAM 6.4 GB  ~4.9 h left
+[22:28:22] step 500/20000  loss 0.1375  0.89 s/step  peak VRAM 6.4 GB  ~4.8 h left
+[22:28:41] validation at step 500: adapter 0.13594  (off 0.13649, linear map 0.13694; better than off)
+[22:29:47] checkpoint + samples at step 500: outputs\adapter_3.4_samples\main\step00500.png
+[22:30:30] step 550/20000  loss 0.1712  0.87 s/step  peak VRAM 9.1 GB  ~4.7 h left
+[22:31:15] step 600/20000  loss 0.1414  0.89 s/step  peak VRAM 9.1 GB  ~4.8 h left
+[22:32:00] step 650/20000  loss 0.1624  0.90 s/step  peak VRAM 9.1 GB  ~4.8 h left
+[22:32:45] step 700/20000  loss 0.1371  0.91 s/step  peak VRAM 9.1 GB  ~4.9 h left
+[22:33:30] step 750/20000  loss 0.1311  0.91 s/step  peak VRAM 9.1 GB  ~4.8 h left
+[22:34:16] step 800/20000  loss 0.1139  0.91 s/step  peak VRAM 9.1 GB  ~4.8 h left
+[22:35:01] step 850/20000  loss 0.1542  0.90 s/step  peak VRAM 9.1 GB  ~4.8 h left
+[22:35:46] step 900/20000  loss 0.1046  0.90 s/step  peak VRAM 9.1 GB  ~4.8 h left
+[22:36:31] step 950/20000  loss 0.1232  0.90 s/step  peak VRAM 9.1 GB  ~4.8 h left
+[22:37:16] step 1000/20000  loss 0.1591  0.90 s/step  peak VRAM 9.1 GB  ~4.8 h left
+[22:37:35] validation at step 1000: adapter 0.13589  (off 0.13649, linear map 0.13694; better than off)
+[22:38:42] checkpoint + samples at step 1000: outputs\adapter_3.4_samples\main\step01000.png
+[22:39:26] step 1050/20000  loss 0.1653  0.86 s/step  peak VRAM 9.1 GB  ~4.5 h left
+[22:40:10] step 1100/20000  loss 0.1608  0.89 s/step  peak VRAM 9.1 GB  ~4.7 h left
+[22:40:55] step 1150/20000  loss 0.1640  0.90 s/step  peak VRAM 9.1 GB  ~4.7 h left
+[22:41:40] step 1200/20000  loss 0.1529  0.90 s/step  peak VRAM 9.1 GB  ~4.7 h left
+[22:42:26] step 1250/20000  loss 0.1523  0.91 s/step  peak VRAM 9.1 GB  ~4.7 h left
+[22:43:11] step 1300/20000  loss 0.1432  0.91 s/step  peak VRAM 9.1 GB  ~4.7 h left
+[22:43:56] step 1350/20000  loss 0.1538  0.90 s/step  peak VRAM 9.1 GB  ~4.7 h left
+[22:44:42] step 1400/20000  loss 0.1158  0.91 s/step  peak VRAM 9.1 GB  ~4.7 h left
+[22:45:27] step 1450/20000  loss 0.1863  0.91 s/step  peak VRAM 9.1 GB  ~4.7 h left
+[22:46:12] step 1500/20000  loss 0.1557  0.90 s/step  peak VRAM 9.1 GB  ~4.6 h left
+[22:46:31] validation at step 1500: adapter 0.13584  (off 0.13649, linear map 0.13694; better than off)
+[22:47:38] checkpoint + samples at step 1500: outputs\adapter_3.4_samples\main\step01500.png
+[22:48:21] step 1550/20000  loss 0.1428  0.86 s/step  peak VRAM 9.1 GB  ~4.4 h left
+[22:49:06] step 1600/20000  loss 0.1494  0.89 s/step  peak VRAM 9.1 GB  ~4.5 h left
+[22:49:50] step 1650/20000  loss 0.1382  0.89 s/step  peak VRAM 9.1 GB  ~4.5 h left
+[22:50:35] step 1700/20000  loss 0.1285  0.89 s/step  peak VRAM 9.1 GB  ~4.5 h left
+[22:51:19] step 1750/20000  loss 0.1605  0.89 s/step  peak VRAM 9.1 GB  ~4.5 h left
+[22:52:04] step 1800/20000  loss 0.1264  0.89 s/step  peak VRAM 9.1 GB  ~4.5 h left
+[22:52:49] step 1850/20000  loss 0.1358  0.90 s/step  peak VRAM 9.1 GB  ~4.5 h left
+[22:53:33] step 1900/20000  loss 0.1303  0.89 s/step  peak VRAM 9.1 GB  ~4.5 h left
+[22:54:18] step 1950/20000  loss 0.1381  0.89 s/step  peak VRAM 9.1 GB  ~4.5 h left
+[22:55:02] step 2000/20000  loss 0.1184  0.89 s/step  peak VRAM 9.1 GB  ~4.5 h left
+[22:55:21] validation at step 2000: adapter 0.13581  (off 0.13649, linear map 0.13694; better than off)
+[22:56:28] checkpoint + samples at step 2000: outputs\adapter_3.4_samples\main\step02000.png
+[22:57:11] step 2050/20000  loss 0.1176  0.86 s/step  peak VRAM 9.1 GB  ~4.3 h left
+[22:57:55] step 2100/20000  loss 0.1290  0.89 s/step  peak VRAM 9.1 GB  ~4.4 h left
+[22:58:40] step 2150/20000  loss 0.1438  0.89 s/step  peak VRAM 9.1 GB  ~4.4 h left
+[22:59:24] step 2200/20000  loss 0.1196  0.89 s/step  peak VRAM 9.1 GB  ~4.4 h left
+[23:00:09] step 2250/20000  loss 0.1368  0.90 s/step  peak VRAM 9.1 GB  ~4.4 h left
+[23:00:55] step 2300/20000  loss 0.1527  0.91 s/step  peak VRAM 9.1 GB  ~4.5 h left
+[23:01:40] step 2350/20000  loss 0.1440  0.91 s/step  peak VRAM 9.1 GB  ~4.4 h left
+[23:02:25] step 2400/20000  loss 0.1337  0.90 s/step  peak VRAM 9.1 GB  ~4.4 h left
+[23:03:10] step 2450/20000  loss 0.1515  0.90 s/step  peak VRAM 9.1 GB  ~4.4 h left
+[23:03:55] step 2500/20000  loss 0.1528  0.90 s/step  peak VRAM 9.1 GB  ~4.4 h left
+[23:04:14] validation at step 2500: adapter 0.13579  (off 0.13649, linear map 0.13694; better than off)
+[23:05:21] checkpoint + samples at step 2500: outputs\adapter_3.4_samples\main\step02500.png
+[23:06:04] step 2550/20000  loss 0.1248  0.86 s/step  peak VRAM 9.1 GB  ~4.2 h left
+[23:06:49] step 2600/20000  loss 0.1428  0.90 s/step  peak VRAM 9.1 GB  ~4.3 h left
+[23:07:34] step 2650/20000  loss 0.1610  0.89 s/step  peak VRAM 9.1 GB  ~4.3 h left
+[23:08:18] step 2700/20000  loss 0.1215  0.89 s/step  peak VRAM 9.1 GB  ~4.3 h left
+[23:09:03] step 2750/20000  loss 0.1247  0.89 s/step  peak VRAM 9.1 GB  ~4.3 h left
+[23:09:47] step 2800/20000  loss 0.1241  0.89 s/step  peak VRAM 9.1 GB  ~4.3 h left
+[23:10:32] step 2850/20000  loss 0.1651  0.89 s/step  peak VRAM 9.1 GB  ~4.3 h left
+[23:11:17] step 2900/20000  loss 0.1481  0.90 s/step  peak VRAM 9.1 GB  ~4.3 h left
+[23:12:01] step 2950/20000  loss 0.1384  0.89 s/step  peak VRAM 9.1 GB  ~4.2 h left
+[23:12:46] step 3000/20000  loss 0.1492  0.90 s/step  peak VRAM 9.1 GB  ~4.2 h left
+[23:13:05] validation at step 3000: adapter 0.13580  (off 0.13649, linear map 0.13694; better than off)
+[23:14:12] checkpoint + samples at step 3000: outputs\adapter_3.4_samples\main\step03000.png
+[23:14:55] step 3050/20000  loss 0.1814  0.87 s/step  peak VRAM 9.1 GB  ~4.1 h left
+[23:15:40] step 3100/20000  loss 0.1476  0.89 s/step  peak VRAM 9.1 GB  ~4.2 h left
+[23:16:25] step 3150/20000  loss 0.1520  0.90 s/step  peak VRAM 9.1 GB  ~4.2 h left
+[23:17:10] step 3200/20000  loss 0.1204  0.90 s/step  peak VRAM 9.1 GB  ~4.2 h left
+[23:17:55] step 3250/20000  loss 0.1341  0.90 s/step  peak VRAM 9.1 GB  ~4.2 h left
+[23:18:40] step 3300/20000  loss 0.1306  0.91 s/step  peak VRAM 9.1 GB  ~4.2 h left
+[23:19:26] step 3350/20000  loss 0.1205  0.90 s/step  peak VRAM 9.1 GB  ~4.2 h left
+[23:20:11] step 3400/20000  loss 0.1428  0.90 s/step  peak VRAM 9.1 GB  ~4.2 h left
+[23:20:56] step 3450/20000  loss 0.1621  0.91 s/step  peak VRAM 9.1 GB  ~4.2 h left
+[23:21:41] step 3500/20000  loss 0.1473  0.91 s/step  peak VRAM 9.1 GB  ~4.2 h left
+[23:22:00] validation at step 3500: adapter 0.13576  (off 0.13649, linear map 0.13694; better than off)
+[23:23:07] checkpoint + samples at step 3500: outputs\adapter_3.4_samples\main\step03500.png
+[23:23:51] step 3550/20000  loss 0.1554  0.88 s/step  peak VRAM 9.1 GB  ~4.0 h left
+[23:24:36] step 3600/20000  loss 0.1400  0.89 s/step  peak VRAM 9.1 GB  ~4.1 h left
+[23:25:21] step 3650/20000  loss 0.1728  0.90 s/step  peak VRAM 9.1 GB  ~4.1 h left
+[23:26:06] step 3700/20000  loss 0.1232  0.90 s/step  peak VRAM 9.1 GB  ~4.1 h left
+[23:26:51] step 3750/20000  loss 0.1206  0.90 s/step  peak VRAM 9.1 GB  ~4.1 h left
+[23:27:36] step 3800/20000  loss 0.1212  0.90 s/step  peak VRAM 9.1 GB  ~4.0 h left
+[23:28:21] step 3850/20000  loss 0.1274  0.90 s/step  peak VRAM 9.1 GB  ~4.0 h left
+[23:29:06] step 3900/20000  loss 0.1244  0.90 s/step  peak VRAM 9.1 GB  ~4.0 h left
+[23:29:51] step 3950/20000  loss 0.1444  0.90 s/step  peak VRAM 9.1 GB  ~4.0 h left
+[23:30:36] step 4000/20000  loss 0.1148  0.91 s/step  peak VRAM 9.1 GB  ~4.0 h left
+[23:30:55] validation at step 4000: adapter 0.13574  (off 0.13649, linear map 0.13694; better than off)
+[23:32:00] checkpoint + samples at step 4000: outputs\adapter_3.4_samples\main\step04000.png
+[23:32:43] step 4050/20000  loss 0.1374  0.86 s/step  peak VRAM 9.1 GB  ~3.8 h left
+[23:33:27] step 4100/20000  loss 0.1285  0.87 s/step  peak VRAM 9.1 GB  ~3.9 h left
+[23:34:12] step 4150/20000  loss 0.1509  0.89 s/step  peak VRAM 9.1 GB  ~3.9 h left
+[23:34:56] step 4200/20000  loss 0.1321  0.89 s/step  peak VRAM 9.1 GB  ~3.9 h left
+[23:35:41] step 4250/20000  loss 0.1457  0.89 s/step  peak VRAM 9.1 GB  ~3.9 h left
+[23:36:25] step 4300/20000  loss 0.0959  0.89 s/step  peak VRAM 9.1 GB  ~3.9 h left
+[23:37:10] step 4350/20000  loss 0.1361  0.89 s/step  peak VRAM 9.1 GB  ~3.9 h left
+[23:37:54] step 4400/20000  loss 0.1373  0.90 s/step  peak VRAM 9.1 GB  ~3.9 h left
+[23:38:39] step 4450/20000  loss 0.1211  0.90 s/step  peak VRAM 9.1 GB  ~3.9 h left
+[23:39:25] step 4500/20000  loss 0.1404  0.90 s/step  peak VRAM 9.1 GB  ~3.9 h left
+[23:39:43] validation at step 4500: adapter 0.13574  (off 0.13649, linear map 0.13694; better than off)
+[23:40:50] checkpoint + samples at step 4500: outputs\adapter_3.4_samples\main\step04500.png
+[23:41:33] step 4550/20000  loss 0.1386  0.86 s/step  peak VRAM 9.1 GB  ~3.7 h left
+[23:42:18] step 4600/20000  loss 0.1453  0.89 s/step  peak VRAM 9.1 GB  ~3.8 h left
+[23:43:02] step 4650/20000  loss 0.1393  0.89 s/step  peak VRAM 9.1 GB  ~3.8 h left
+[23:43:47] step 4700/20000  loss 0.1429  0.89 s/step  peak VRAM 9.1 GB  ~3.8 h left
+[23:44:31] step 4750/20000  loss 0.1403  0.89 s/step  peak VRAM 9.1 GB  ~3.8 h left
+[23:45:16] step 4800/20000  loss 0.1572  0.89 s/step  peak VRAM 9.1 GB  ~3.8 h left
+[23:46:01] step 4850/20000  loss 0.1454  0.91 s/step  peak VRAM 9.1 GB  ~3.8 h left
+[23:46:46] step 4900/20000  loss 0.1245  0.90 s/step  peak VRAM 9.1 GB  ~3.8 h left
+[23:47:31] step 4950/20000  loss 0.1527  0.89 s/step  peak VRAM 9.1 GB  ~3.7 h left
+[23:48:15] step 5000/20000  loss 0.1393  0.89 s/step  peak VRAM 9.1 GB  ~3.7 h left
+[23:48:34] validation at step 5000: adapter 0.13572  (off 0.13649, linear map 0.13694; better than off)
+[23:49:41] checkpoint + samples at step 5000: outputs\adapter_3.4_samples\main\step05000.png
+[23:50:23] step 5050/20000  loss 0.1423  0.85 s/step  peak VRAM 9.1 GB  ~3.5 h left
+[23:51:07] step 5100/20000  loss 0.1548  0.88 s/step  peak VRAM 9.1 GB  ~3.6 h left
+[23:51:51] step 5150/20000  loss 0.1858  0.88 s/step  peak VRAM 9.1 GB  ~3.6 h left
+[23:52:36] step 5200/20000  loss 0.1409  0.89 s/step  peak VRAM 9.1 GB  ~3.6 h left
+[23:53:20] step 5250/20000  loss 0.1229  0.88 s/step  peak VRAM 9.1 GB  ~3.6 h left
+[23:54:04] step 5300/20000  loss 0.1223  0.89 s/step  peak VRAM 9.1 GB  ~3.6 h left
+[23:54:49] step 5350/20000  loss 0.1173  0.89 s/step  peak VRAM 9.1 GB  ~3.6 h left
+[23:55:33] step 5400/20000  loss 0.1428  0.89 s/step  peak VRAM 9.1 GB  ~3.6 h left
+[23:56:18] step 5450/20000  loss 0.1468  0.89 s/step  peak VRAM 9.1 GB  ~3.6 h left
+[23:57:03] step 5500/20000  loss 0.1797  0.89 s/step  peak VRAM 9.1 GB  ~3.6 h left
+[23:57:21] validation at step 5500: adapter 0.13570  (off 0.13649, linear map 0.13694; better than off)
+[23:58:30] checkpoint + samples at step 5500: outputs\adapter_3.4_samples\main\step05500.png
+[23:59:13] step 5550/20000  loss 0.1211  0.86 s/step  peak VRAM 9.1 GB  ~3.5 h left
+[23:59:57] step 5600/20000  loss 0.1582  0.89 s/step  peak VRAM 9.1 GB  ~3.5 h left
+[00:00:42] step 5650/20000  loss 0.1465  0.90 s/step  peak VRAM 9.1 GB  ~3.6 h left
+[00:01:27] step 5700/20000  loss 0.1342  0.90 s/step  peak VRAM 9.1 GB  ~3.6 h left
+[00:02:12] step 5750/20000  loss 0.0879  0.90 s/step  peak VRAM 9.1 GB  ~3.6 h left
+[00:02:56] step 5800/20000  loss 0.1520  0.89 s/step  peak VRAM 9.1 GB  ~3.5 h left
+[00:03:40] step 5850/20000  loss 0.1096  0.88 s/step  peak VRAM 9.1 GB  ~3.5 h left
+[00:04:25] step 5900/20000  loss 0.1343  0.89 s/step  peak VRAM 9.1 GB  ~3.5 h left
+[00:05:09] step 5950/20000  loss 0.1660  0.89 s/step  peak VRAM 9.1 GB  ~3.5 h left
+[00:05:54] step 6000/20000  loss 0.1560  0.89 s/step  peak VRAM 9.1 GB  ~3.5 h left
+[00:06:12] validation at step 6000: adapter 0.13568  (off 0.13649, linear map 0.13694; better than off)
+[00:07:19] checkpoint + samples at step 6000: outputs\adapter_3.4_samples\main\step06000.png
+[00:08:02] step 6050/20000  loss 0.1672  0.85 s/step  peak VRAM 9.1 GB  ~3.3 h left
+[00:08:45] step 6100/20000  loss 0.1457  0.87 s/step  peak VRAM 9.1 GB  ~3.4 h left
+[00:09:30] step 6150/20000  loss 0.1350  0.88 s/step  peak VRAM 9.1 GB  ~3.4 h left
+[00:10:14] step 6200/20000  loss 0.1517  0.88 s/step  peak VRAM 9.1 GB  ~3.4 h left
+[00:10:58] step 6250/20000  loss 0.1409  0.89 s/step  peak VRAM 9.1 GB  ~3.4 h left
+[00:11:43] step 6300/20000  loss 0.1172  0.89 s/step  peak VRAM 9.1 GB  ~3.4 h left
+[00:12:28] step 6350/20000  loss 0.1119  0.90 s/step  peak VRAM 9.1 GB  ~3.4 h left
+[00:13:13] step 6400/20000  loss 0.1402  0.90 s/step  peak VRAM 9.1 GB  ~3.4 h left
+[00:13:58] step 6450/20000  loss 0.1572  0.90 s/step  peak VRAM 9.1 GB  ~3.4 h left
+[00:14:43] step 6500/20000  loss 0.1448  0.90 s/step  peak VRAM 9.1 GB  ~3.4 h left
+[00:15:02] validation at step 6500: adapter 0.13570  (off 0.13649, linear map 0.13694; better than off)
+[00:16:07] checkpoint + samples at step 6500: outputs\adapter_3.4_samples\main\step06500.png
+[00:16:49] step 6550/20000  loss 0.1194  0.86 s/step  peak VRAM 9.1 GB  ~3.2 h left
+[00:17:34] step 6600/20000  loss 0.1223  0.88 s/step  peak VRAM 9.1 GB  ~3.3 h left
+[00:18:18] step 6650/20000  loss 0.1238  0.89 s/step  peak VRAM 9.1 GB  ~3.3 h left
+[00:19:03] step 6700/20000  loss 0.1481  0.90 s/step  peak VRAM 9.1 GB  ~3.3 h left
+[00:19:47] step 6750/20000  loss 0.1416  0.89 s/step  peak VRAM 9.1 GB  ~3.3 h left
+[00:20:32] step 6800/20000  loss 0.1549  0.90 s/step  peak VRAM 9.1 GB  ~3.3 h left
+[00:21:17] step 6850/20000  loss 0.1391  0.89 s/step  peak VRAM 9.1 GB  ~3.3 h left
+[00:22:01] step 6900/20000  loss 0.1414  0.89 s/step  peak VRAM 9.1 GB  ~3.3 h left
+[00:22:46] step 6950/20000  loss 0.1604  0.89 s/step  peak VRAM 9.1 GB  ~3.2 h left
+[00:23:31] step 7000/20000  loss 0.1385  0.89 s/step  peak VRAM 9.1 GB  ~3.2 h left
+[00:23:50] validation at step 7000: adapter 0.13568  (off 0.13649, linear map 0.13694; better than off)
+[00:24:56] checkpoint + samples at step 7000: outputs\adapter_3.4_samples\main\step07000.png
+[00:25:39] step 7050/20000  loss 0.1299  0.85 s/step  peak VRAM 9.1 GB  ~3.1 h left
+[00:26:23] step 7100/20000  loss 0.1486  0.88 s/step  peak VRAM 9.1 GB  ~3.2 h left
+[00:27:07] step 7150/20000  loss 0.1250  0.88 s/step  peak VRAM 9.1 GB  ~3.1 h left
+[00:27:51] step 7200/20000  loss 0.1269  0.89 s/step  peak VRAM 9.1 GB  ~3.2 h left
+[00:28:36] step 7250/20000  loss 0.1499  0.89 s/step  peak VRAM 9.1 GB  ~3.1 h left
+[00:29:20] step 7300/20000  loss 0.1554  0.89 s/step  peak VRAM 9.1 GB  ~3.1 h left
+[00:30:05] step 7350/20000  loss 0.1136  0.89 s/step  peak VRAM 9.1 GB  ~3.1 h left
+[00:30:49] step 7400/20000  loss 0.1230  0.89 s/step  peak VRAM 9.1 GB  ~3.1 h left
+[00:31:34] step 7450/20000  loss 0.1197  0.89 s/step  peak VRAM 9.1 GB  ~3.1 h left
+[00:32:18] step 7500/20000  loss 0.1506  0.89 s/step  peak VRAM 9.1 GB  ~3.1 h left
+[00:32:37] validation at step 7500: adapter 0.13568  (off 0.13649, linear map 0.13694; better than off)
+[00:33:45] checkpoint + samples at step 7500: outputs\adapter_3.4_samples\main\step07500.png
+[00:34:28] step 7550/20000  loss 0.1548  0.86 s/step  peak VRAM 9.1 GB  ~3.0 h left
+[00:35:12] step 7600/20000  loss 0.1495  0.89 s/step  peak VRAM 9.1 GB  ~3.1 h left
+[00:35:57] step 7650/20000  loss 0.1487  0.89 s/step  peak VRAM 9.1 GB  ~3.1 h left
+[00:36:42] step 7700/20000  loss 0.1532  0.90 s/step  peak VRAM 9.1 GB  ~3.1 h left
+[00:37:26] step 7750/20000  loss 0.1634  0.89 s/step  peak VRAM 9.1 GB  ~3.0 h left
+[00:38:11] step 7800/20000  loss 0.1443  0.90 s/step  peak VRAM 9.1 GB  ~3.0 h left
+[00:38:56] step 7850/20000  loss 0.1412  0.90 s/step  peak VRAM 9.1 GB  ~3.0 h left
+[00:39:41] step 7900/20000  loss 0.0989  0.89 s/step  peak VRAM 9.1 GB  ~3.0 h left
+[00:40:26] step 7950/20000  loss 0.1712  0.90 s/step  peak VRAM 9.1 GB  ~3.0 h left
+[00:41:10] step 8000/20000  loss 0.1137  0.89 s/step  peak VRAM 9.1 GB  ~3.0 h left
+[00:41:29] validation at step 8000: adapter 0.13566  (off 0.13649, linear map 0.13694; better than off)
+[00:42:36] checkpoint + samples at step 8000: outputs\adapter_3.4_samples\main\step08000.png
+[00:43:19] step 8050/20000  loss 0.1265  0.85 s/step  peak VRAM 9.1 GB  ~2.8 h left
+[00:44:03] step 8100/20000  loss 0.1405  0.88 s/step  peak VRAM 9.1 GB  ~2.9 h left
+[00:44:47] step 8150/20000  loss 0.1729  0.88 s/step  peak VRAM 9.1 GB  ~2.9 h left
+[00:45:31] step 8200/20000  loss 0.1534  0.88 s/step  peak VRAM 9.1 GB  ~2.9 h left
+[00:46:15] step 8250/20000  loss 0.1356  0.88 s/step  peak VRAM 9.1 GB  ~2.9 h left
+[00:46:59] step 8300/20000  loss 0.1415  0.88 s/step  peak VRAM 9.1 GB  ~2.9 h left
+[00:47:44] step 8350/20000  loss 0.1346  0.89 s/step  peak VRAM 9.1 GB  ~2.9 h left
+[00:48:29] step 8400/20000  loss 0.1453  0.89 s/step  peak VRAM 9.1 GB  ~2.9 h left
+[00:49:13] step 8450/20000  loss 0.1442  0.89 s/step  peak VRAM 9.1 GB  ~2.9 h left
+[00:49:58] step 8500/20000  loss 0.1578  0.90 s/step  peak VRAM 9.1 GB  ~2.9 h left
+[00:50:17] validation at step 8500: adapter 0.13564  (off 0.13649, linear map 0.13694; better than off)
+[00:51:24] checkpoint + samples at step 8500: outputs\adapter_3.4_samples\main\step08500.png
+[00:52:08] step 8550/20000  loss 0.1330  0.88 s/step  peak VRAM 9.1 GB  ~2.8 h left
+[00:52:55] step 8600/20000  loss 0.1247  0.94 s/step  peak VRAM 9.1 GB  ~3.0 h left
+[00:53:42] step 8650/20000  loss 0.1312  0.94 s/step  peak VRAM 9.1 GB  ~3.0 h left
+[00:54:28] step 8700/20000  loss 0.1174  0.91 s/step  peak VRAM 9.1 GB  ~2.9 h left
+[00:55:13] step 8750/20000  loss 0.1625  0.90 s/step  peak VRAM 9.1 GB  ~2.8 h left
+[00:55:58] step 8800/20000  loss 0.1502  0.90 s/step  peak VRAM 9.1 GB  ~2.8 h left
+[00:56:43] step 8850/20000  loss 0.1549  0.90 s/step  peak VRAM 9.1 GB  ~2.8 h left
+[00:57:28] step 8900/20000  loss 0.1286  0.90 s/step  peak VRAM 9.1 GB  ~2.8 h left
+[00:58:13] step 8950/20000  loss 0.1374  0.90 s/step  peak VRAM 9.1 GB  ~2.8 h left
+[00:58:57] step 9000/20000  loss 0.1330  0.89 s/step  peak VRAM 9.1 GB  ~2.7 h left
+[00:59:16] validation at step 9000: adapter 0.13565  (off 0.13649, linear map 0.13694; better than off)
+[01:00:23] checkpoint + samples at step 9000: outputs\adapter_3.4_samples\main\step09000.png
+[01:01:06] step 9050/20000  loss 0.1464  0.86 s/step  peak VRAM 9.1 GB  ~2.6 h left
+[01:01:50] step 9100/20000  loss 0.1369  0.88 s/step  peak VRAM 9.1 GB  ~2.7 h left
+[01:02:34] step 9150/20000  loss 0.1196  0.88 s/step  peak VRAM 9.1 GB  ~2.7 h left
+[01:03:19] step 9200/20000  loss 0.1668  0.89 s/step  peak VRAM 9.1 GB  ~2.7 h left
+[01:04:03] step 9250/20000  loss 0.1094  0.89 s/step  peak VRAM 9.1 GB  ~2.7 h left
+[01:04:47] step 9300/20000  loss 0.1370  0.89 s/step  peak VRAM 9.1 GB  ~2.6 h left
+[01:05:32] step 9350/20000  loss 0.1574  0.90 s/step  peak VRAM 9.1 GB  ~2.7 h left
+[01:06:18] step 9400/20000  loss 0.1425  0.90 s/step  peak VRAM 9.1 GB  ~2.7 h left
+[01:07:03] step 9450/20000  loss 0.1255  0.90 s/step  peak VRAM 9.1 GB  ~2.6 h left
+[01:07:48] step 9500/20000  loss 0.1143  0.90 s/step  peak VRAM 9.1 GB  ~2.6 h left
+[01:08:07] validation at step 9500: adapter 0.13566  (off 0.13649, linear map 0.13694; better than off)
+[01:09:10] checkpoint + samples at step 9500: outputs\adapter_3.4_samples\main\step09500.png
+[01:09:53] step 9550/20000  loss 0.1149  0.86 s/step  peak VRAM 9.1 GB  ~2.5 h left
+[01:10:37] step 9600/20000  loss 0.1521  0.88 s/step  peak VRAM 9.1 GB  ~2.5 h left
+[01:11:21] step 9650/20000  loss 0.1429  0.89 s/step  peak VRAM 9.1 GB  ~2.6 h left
+[01:12:06] step 9700/20000  loss 0.1185  0.89 s/step  peak VRAM 9.1 GB  ~2.5 h left
+[01:12:50] step 9750/20000  loss 0.1234  0.89 s/step  peak VRAM 9.1 GB  ~2.5 h left
+[01:13:35] step 9800/20000  loss 0.1425  0.89 s/step  peak VRAM 9.1 GB  ~2.5 h left
+[01:14:20] step 9850/20000  loss 0.1497  0.89 s/step  peak VRAM 9.1 GB  ~2.5 h left
+[01:15:04] step 9900/20000  loss 0.1275  0.89 s/step  peak VRAM 9.1 GB  ~2.5 h left
+[01:15:49] step 9950/20000  loss 0.1448  0.89 s/step  peak VRAM 9.1 GB  ~2.5 h left
+[01:16:33] step 10000/20000  loss 0.1118  0.89 s/step  peak VRAM 9.1 GB  ~2.5 h left
+[01:16:52] validation at step 10000: adapter 0.13563  (off 0.13649, linear map 0.13694; better than off)
+[01:17:58] checkpoint + samples at step 10000: outputs\adapter_3.4_samples\main\step10000.png
+[01:18:41] step 10050/20000  loss 0.1139  0.86 s/step  peak VRAM 9.1 GB  ~2.4 h left
+[01:19:26] step 10100/20000  loss 0.1865  0.89 s/step  peak VRAM 9.1 GB  ~2.4 h left
+[01:20:10] step 10150/20000  loss 0.1491  0.89 s/step  peak VRAM 9.1 GB  ~2.4 h left
+[01:20:55] step 10200/20000  loss 0.1523  0.89 s/step  peak VRAM 9.1 GB  ~2.4 h left
+[01:21:40] step 10250/20000  loss 0.1468  0.90 s/step  peak VRAM 9.1 GB  ~2.4 h left
+[01:22:25] step 10300/20000  loss 0.1553  0.90 s/step  peak VRAM 9.1 GB  ~2.4 h left
+[01:23:10] step 10350/20000  loss 0.1295  0.90 s/step  peak VRAM 9.1 GB  ~2.4 h left
+[01:23:55] step 10400/20000  loss 0.1273  0.90 s/step  peak VRAM 9.1 GB  ~2.4 h left
+[01:24:40] step 10450/20000  loss 0.1161  0.90 s/step  peak VRAM 9.1 GB  ~2.4 h left
+[01:25:25] step 10500/20000  loss 0.1516  0.90 s/step  peak VRAM 9.1 GB  ~2.4 h left
+[01:25:44] validation at step 10500: adapter 0.13563  (off 0.13649, linear map 0.13694; better than off)
+[01:26:50] checkpoint + samples at step 10500: outputs\adapter_3.4_samples\main\step10500.png
+[01:27:33] step 10550/20000  loss 0.1378  0.87 s/step  peak VRAM 9.1 GB  ~2.3 h left
+[01:28:18] step 10600/20000  loss 0.1151  0.89 s/step  peak VRAM 9.1 GB  ~2.3 h left
+[01:29:03] step 10650/20000  loss 0.1445  0.90 s/step  peak VRAM 9.1 GB  ~2.3 h left
+[01:29:48] step 10700/20000  loss 0.1755  0.90 s/step  peak VRAM 9.1 GB  ~2.3 h left
+[01:30:33] step 10750/20000  loss 0.1429  0.90 s/step  peak VRAM 9.1 GB  ~2.3 h left
+[01:31:18] step 10800/20000  loss 0.1683  0.90 s/step  peak VRAM 9.1 GB  ~2.3 h left
+[01:32:03] step 10850/20000  loss 0.1398  0.90 s/step  peak VRAM 9.1 GB  ~2.3 h left
+[01:32:48] step 10900/20000  loss 0.1527  0.90 s/step  peak VRAM 9.1 GB  ~2.3 h left
+[01:33:33] step 10950/20000  loss 0.1392  0.89 s/step  peak VRAM 9.1 GB  ~2.2 h left
+[01:34:18] step 11000/20000  loss 0.1523  0.89 s/step  peak VRAM 9.1 GB  ~2.2 h left
+[01:34:36] validation at step 11000: adapter 0.13562  (off 0.13649, linear map 0.13694; better than off)
+[01:35:43] checkpoint + samples at step 11000: outputs\adapter_3.4_samples\main\step11000.png
+[01:36:26] step 11050/20000  loss 0.1392  0.85 s/step  peak VRAM 9.1 GB  ~2.1 h left
+[01:37:10] step 11100/20000  loss 0.0996  0.88 s/step  peak VRAM 9.1 GB  ~2.2 h left
+[01:37:54] step 11150/20000  loss 0.1445  0.89 s/step  peak VRAM 9.1 GB  ~2.2 h left
+[01:38:39] step 11200/20000  loss 0.1450  0.90 s/step  peak VRAM 9.1 GB  ~2.2 h left
+[01:39:24] step 11250/20000  loss 0.1612  0.90 s/step  peak VRAM 9.1 GB  ~2.2 h left
+[01:40:09] step 11300/20000  loss 0.1620  0.90 s/step  peak VRAM 9.1 GB  ~2.2 h left
+[01:40:54] step 11350/20000  loss 0.1597  0.90 s/step  peak VRAM 9.1 GB  ~2.2 h left
+[01:41:39] step 11400/20000  loss 0.1533  0.91 s/step  peak VRAM 9.1 GB  ~2.2 h left
+[01:42:25] step 11450/20000  loss 0.1389  0.90 s/step  peak VRAM 9.1 GB  ~2.1 h left
+[01:43:10] step 11500/20000  loss 0.1567  0.91 s/step  peak VRAM 9.1 GB  ~2.1 h left
+[01:43:29] validation at step 11500: adapter 0.13561  (off 0.13649, linear map 0.13694; better than off)
+[01:44:36] checkpoint + samples at step 11500: outputs\adapter_3.4_samples\main\step11500.png
+[01:45:19] step 11550/20000  loss 0.1346  0.86 s/step  peak VRAM 9.1 GB  ~2.0 h left
+[01:46:03] step 11600/20000  loss 0.1391  0.89 s/step  peak VRAM 9.1 GB  ~2.1 h left
+[01:46:48] step 11650/20000  loss 0.1547  0.89 s/step  peak VRAM 9.1 GB  ~2.1 h left
+[01:47:33] step 11700/20000  loss 0.1518  0.90 s/step  peak VRAM 9.1 GB  ~2.1 h left
+[01:48:17] step 11750/20000  loss 0.1377  0.89 s/step  peak VRAM 9.1 GB  ~2.0 h left
+[01:49:02] step 11800/20000  loss 0.1460  0.89 s/step  peak VRAM 9.1 GB  ~2.0 h left
+[01:49:47] step 11850/20000  loss 0.1438  0.89 s/step  peak VRAM 9.1 GB  ~2.0 h left
+[01:50:31] step 11900/20000  loss 0.1560  0.88 s/step  peak VRAM 9.1 GB  ~2.0 h left
+[01:51:15] step 11950/20000  loss 0.1709  0.89 s/step  peak VRAM 9.1 GB  ~2.0 h left
+[01:52:00] step 12000/20000  loss 0.1451  0.89 s/step  peak VRAM 9.1 GB  ~2.0 h left
+[01:52:18] validation at step 12000: adapter 0.13560  (off 0.13649, linear map 0.13694; better than off)
+[01:53:24] checkpoint + samples at step 12000: outputs\adapter_3.4_samples\main\step12000.png
+[01:54:06] step 12050/20000  loss 0.1067  0.84 s/step  peak VRAM 9.1 GB  ~1.9 h left
+[01:54:49] step 12100/20000  loss 0.1181  0.87 s/step  peak VRAM 9.1 GB  ~1.9 h left
+[01:55:34] step 12150/20000  loss 0.1399  0.89 s/step  peak VRAM 9.1 GB  ~1.9 h left
+[01:56:18] step 12200/20000  loss 0.1562  0.88 s/step  peak VRAM 9.1 GB  ~1.9 h left
+[01:57:03] step 12250/20000  loss 0.1299  0.89 s/step  peak VRAM 9.1 GB  ~1.9 h left
+[01:57:47] step 12300/20000  loss 0.1407  0.89 s/step  peak VRAM 9.1 GB  ~1.9 h left
+[01:58:32] step 12350/20000  loss 0.1518  0.90 s/step  peak VRAM 9.1 GB  ~1.9 h left
+[01:59:17] step 12400/20000  loss 0.1688  0.90 s/step  peak VRAM 9.1 GB  ~1.9 h left
+[02:00:02] step 12450/20000  loss 0.1437  0.90 s/step  peak VRAM 9.1 GB  ~1.9 h left
+[02:00:47] step 12500/20000  loss 0.1633  0.90 s/step  peak VRAM 9.1 GB  ~1.9 h left
+[02:01:06] validation at step 12500: adapter 0.13560  (off 0.13649, linear map 0.13694; better than off)
+[02:02:12] checkpoint + samples at step 12500: outputs\adapter_3.4_samples\main\step12500.png
+[02:02:56] step 12550/20000  loss 0.1175  0.87 s/step  peak VRAM 9.1 GB  ~1.8 h left
+[02:03:40] step 12600/20000  loss 0.1240  0.89 s/step  peak VRAM 9.1 GB  ~1.8 h left
+[02:04:24] step 12650/20000  loss 0.1666  0.89 s/step  peak VRAM 9.1 GB  ~1.8 h left
+[02:05:09] step 12700/20000  loss 0.1574  0.89 s/step  peak VRAM 9.1 GB  ~1.8 h left
+[02:05:53] step 12750/20000  loss 0.1156  0.89 s/step  peak VRAM 9.1 GB  ~1.8 h left
+[02:06:37] step 12800/20000  loss 0.1199  0.89 s/step  peak VRAM 9.1 GB  ~1.8 h left
+[02:07:21] step 12850/20000  loss 0.1348  0.88 s/step  peak VRAM 9.1 GB  ~1.7 h left
+[02:08:06] step 12900/20000  loss 0.1475  0.89 s/step  peak VRAM 9.1 GB  ~1.8 h left
+[02:08:50] step 12950/20000  loss 0.1308  0.89 s/step  peak VRAM 9.1 GB  ~1.7 h left
+[02:09:35] step 13000/20000  loss 0.1268  0.89 s/step  peak VRAM 9.1 GB  ~1.7 h left
+[02:09:54] validation at step 13000: adapter 0.13559  (off 0.13649, linear map 0.13694; better than off)
+[02:11:01] checkpoint + samples at step 13000: outputs\adapter_3.4_samples\main\step13000.png
+[02:11:43] step 13050/20000  loss 0.1321  0.85 s/step  peak VRAM 9.1 GB  ~1.6 h left
+[02:12:27] step 13100/20000  loss 0.1463  0.88 s/step  peak VRAM 9.1 GB  ~1.7 h left
+[02:13:12] step 13150/20000  loss 0.1347  0.89 s/step  peak VRAM 9.1 GB  ~1.7 h left
+[02:13:57] step 13200/20000  loss 0.1283  0.90 s/step  peak VRAM 9.1 GB  ~1.7 h left
+[02:14:42] step 13250/20000  loss 0.1538  0.90 s/step  peak VRAM 9.1 GB  ~1.7 h left
+[02:15:27] step 13300/20000  loss 0.1344  0.91 s/step  peak VRAM 9.1 GB  ~1.7 h left
+[02:16:13] step 13350/20000  loss 0.1123  0.91 s/step  peak VRAM 9.1 GB  ~1.7 h left
+[02:16:58] step 13400/20000  loss 0.1363  0.91 s/step  peak VRAM 9.1 GB  ~1.7 h left
+[02:17:43] step 13450/20000  loss 0.1621  0.90 s/step  peak VRAM 9.1 GB  ~1.6 h left
+[02:18:28] step 13500/20000  loss 0.1536  0.90 s/step  peak VRAM 9.1 GB  ~1.6 h left
+[02:18:47] validation at step 13500: adapter 0.13559  (off 0.13649, linear map 0.13694; better than off)
+[02:19:56] checkpoint + samples at step 13500: outputs\adapter_3.4_samples\main\step13500.png
+[02:20:40] step 13550/20000  loss 0.1528  0.87 s/step  peak VRAM 9.1 GB  ~1.6 h left
+[02:21:25] step 13600/20000  loss 0.1486  0.89 s/step  peak VRAM 9.1 GB  ~1.6 h left
+[02:22:09] step 13650/20000  loss 0.1361  0.89 s/step  peak VRAM 9.1 GB  ~1.6 h left
+[02:22:54] step 13700/20000  loss 0.1352  0.89 s/step  peak VRAM 9.1 GB  ~1.6 h left
+[02:23:39] step 13750/20000  loss 0.1199  0.90 s/step  peak VRAM 9.1 GB  ~1.6 h left
+[02:24:24] step 13800/20000  loss 0.1415  0.90 s/step  peak VRAM 9.1 GB  ~1.5 h left
+[02:25:08] step 13850/20000  loss 0.1003  0.89 s/step  peak VRAM 9.1 GB  ~1.5 h left
+[02:25:53] step 13900/20000  loss 0.1419  0.90 s/step  peak VRAM 9.1 GB  ~1.5 h left
+[02:26:38] step 13950/20000  loss 0.1384  0.89 s/step  peak VRAM 9.1 GB  ~1.5 h left
+[02:27:22] step 14000/20000  loss 0.1435  0.89 s/step  peak VRAM 9.1 GB  ~1.5 h left
+[02:27:41] validation at step 14000: adapter 0.13559  (off 0.13649, linear map 0.13694; better than off)
+[02:28:49] checkpoint + samples at step 14000: outputs\adapter_3.4_samples\main\step14000.png
+[02:29:31] step 14050/20000  loss 0.1441  0.85 s/step  peak VRAM 9.1 GB  ~1.4 h left
+[02:30:15] step 14100/20000  loss 0.1342  0.88 s/step  peak VRAM 9.1 GB  ~1.4 h left
+[02:31:00] step 14150/20000  loss 0.1442  0.89 s/step  peak VRAM 9.1 GB  ~1.4 h left
+[02:31:44] step 14200/20000  loss 0.1296  0.89 s/step  peak VRAM 9.1 GB  ~1.4 h left
+[02:32:29] step 14250/20000  loss 0.1125  0.89 s/step  peak VRAM 9.1 GB  ~1.4 h left
+[02:33:13] step 14300/20000  loss 0.1486  0.89 s/step  peak VRAM 9.1 GB  ~1.4 h left
+[02:33:58] step 14350/20000  loss 0.1307  0.90 s/step  peak VRAM 9.1 GB  ~1.4 h left
+[02:34:43] step 14400/20000  loss 0.1382  0.90 s/step  peak VRAM 9.1 GB  ~1.4 h left
+[02:35:28] step 14450/20000  loss 0.1295  0.89 s/step  peak VRAM 9.1 GB  ~1.4 h left
+[02:36:13] step 14500/20000  loss 0.1531  0.90 s/step  peak VRAM 9.1 GB  ~1.4 h left
+[02:36:32] validation at step 14500: adapter 0.13559  (off 0.13649, linear map 0.13694; better than off)
+[02:37:39] checkpoint + samples at step 14500: outputs\adapter_3.4_samples\main\step14500.png
+[02:38:22] step 14550/20000  loss 0.1231  0.86 s/step  peak VRAM 9.1 GB  ~1.3 h left
+[02:39:06] step 14600/20000  loss 0.1376  0.88 s/step  peak VRAM 9.1 GB  ~1.3 h left
+[02:39:50] step 14650/20000  loss 0.1404  0.89 s/step  peak VRAM 9.1 GB  ~1.3 h left
+[02:40:35] step 14700/20000  loss 0.1393  0.89 s/step  peak VRAM 9.1 GB  ~1.3 h left
+[02:41:20] step 14750/20000  loss 0.1589  0.89 s/step  peak VRAM 9.1 GB  ~1.3 h left
+[02:42:05] step 14800/20000  loss 0.1189  0.90 s/step  peak VRAM 9.1 GB  ~1.3 h left
+[02:42:49] step 14850/20000  loss 0.1559  0.89 s/step  peak VRAM 9.1 GB  ~1.3 h left
+[02:43:34] step 14900/20000  loss 0.1835  0.89 s/step  peak VRAM 9.1 GB  ~1.3 h left
+[02:44:19] step 14950/20000  loss 0.1525  0.90 s/step  peak VRAM 9.1 GB  ~1.3 h left
+[02:45:04] step 15000/20000  loss 0.1549  0.90 s/step  peak VRAM 9.1 GB  ~1.2 h left
+[02:45:22] validation at step 15000: adapter 0.13559  (off 0.13649, linear map 0.13694; better than off)
+[02:46:26] checkpoint + samples at step 15000: outputs\adapter_3.4_samples\main\step15000.png
+[02:47:09] step 15050/20000  loss 0.1648  0.85 s/step  peak VRAM 9.1 GB  ~1.2 h left
+[02:47:53] step 15100/20000  loss 0.1760  0.88 s/step  peak VRAM 9.1 GB  ~1.2 h left
+[02:48:37] step 15150/20000  loss 0.1332  0.89 s/step  peak VRAM 9.1 GB  ~1.2 h left
+[02:49:21] step 15200/20000  loss 0.1611  0.89 s/step  peak VRAM 9.1 GB  ~1.2 h left
+[02:50:06] step 15250/20000  loss 0.1325  0.89 s/step  peak VRAM 9.1 GB  ~1.2 h left
+[02:50:50] step 15300/20000  loss 0.1422  0.89 s/step  peak VRAM 9.1 GB  ~1.2 h left
+[02:51:35] step 15350/20000  loss 0.1163  0.89 s/step  peak VRAM 9.1 GB  ~1.2 h left
+[02:52:20] step 15400/20000  loss 0.1645  0.90 s/step  peak VRAM 9.1 GB  ~1.1 h left
+[02:53:05] step 15450/20000  loss 0.1423  0.90 s/step  peak VRAM 9.1 GB  ~1.1 h left
+[02:53:50] step 15500/20000  loss 0.1522  0.90 s/step  peak VRAM 9.1 GB  ~1.1 h left
+[02:54:09] validation at step 15500: adapter 0.13560  (off 0.13649, linear map 0.13694; better than off)
+[02:55:16] checkpoint + samples at step 15500: outputs\adapter_3.4_samples\main\step15500.png
+[02:55:59] step 15550/20000  loss 0.1378  0.85 s/step  peak VRAM 9.1 GB  ~1.1 h left
+[02:56:43] step 15600/20000  loss 0.1442  0.88 s/step  peak VRAM 9.1 GB  ~1.1 h left
+[02:57:27] step 15650/20000  loss 0.1299  0.89 s/step  peak VRAM 9.1 GB  ~1.1 h left
+[02:58:12] step 15700/20000  loss 0.1374  0.89 s/step  peak VRAM 9.1 GB  ~1.1 h left
+[02:58:57] step 15750/20000  loss 0.1053  0.89 s/step  peak VRAM 9.1 GB  ~1.1 h left
+[02:59:41] step 15800/20000  loss 0.1477  0.88 s/step  peak VRAM 9.1 GB  ~1.0 h left
+[03:00:25] step 15850/20000  loss 0.1524  0.89 s/step  peak VRAM 9.1 GB  ~1.0 h left
+[03:01:10] step 15900/20000  loss 0.1403  0.89 s/step  peak VRAM 9.1 GB  ~1.0 h left
+[03:01:54] step 15950/20000  loss 0.1089  0.89 s/step  peak VRAM 9.1 GB  ~1.0 h left
+[03:02:39] step 16000/20000  loss 0.1581  0.89 s/step  peak VRAM 9.1 GB  ~1.0 h left
+[03:02:57] validation at step 16000: adapter 0.13558  (off 0.13649, linear map 0.13694; better than off)
+[03:04:04] checkpoint + samples at step 16000: outputs\adapter_3.4_samples\main\step16000.png
+[03:04:47] step 16050/20000  loss 0.1383  0.85 s/step  peak VRAM 9.1 GB  ~0.9 h left
+[03:05:31] step 16100/20000  loss 0.1215  0.88 s/step  peak VRAM 9.1 GB  ~1.0 h left
+[03:06:15] step 16150/20000  loss 0.1347  0.89 s/step  peak VRAM 9.1 GB  ~1.0 h left
+[03:07:00] step 16200/20000  loss 0.1920  0.89 s/step  peak VRAM 9.1 GB  ~0.9 h left
+[03:07:45] step 16250/20000  loss 0.1226  0.89 s/step  peak VRAM 9.1 GB  ~0.9 h left
+[03:08:29] step 16300/20000  loss 0.1418  0.90 s/step  peak VRAM 9.1 GB  ~0.9 h left
+[03:09:14] step 16350/20000  loss 0.1161  0.90 s/step  peak VRAM 9.1 GB  ~0.9 h left
+[03:09:59] step 16400/20000  loss 0.1459  0.90 s/step  peak VRAM 9.1 GB  ~0.9 h left
+[03:10:44] step 16450/20000  loss 0.1369  0.90 s/step  peak VRAM 9.1 GB  ~0.9 h left
+[03:11:29] step 16500/20000  loss 0.1342  0.90 s/step  peak VRAM 9.1 GB  ~0.9 h left
+[03:11:48] validation at step 16500: adapter 0.13558  (off 0.13649, linear map 0.13694; better than off)
+[03:12:55] checkpoint + samples at step 16500: outputs\adapter_3.4_samples\main\step16500.png
+[03:13:39] step 16550/20000  loss 0.1227  0.87 s/step  peak VRAM 9.1 GB  ~0.8 h left
+[03:14:23] step 16600/20000  loss 0.1210  0.88 s/step  peak VRAM 9.1 GB  ~0.8 h left
+[03:15:07] step 16650/20000  loss 0.1202  0.89 s/step  peak VRAM 9.1 GB  ~0.8 h left
+[03:15:52] step 16700/20000  loss 0.1474  0.89 s/step  peak VRAM 9.1 GB  ~0.8 h left
+[03:16:37] step 16750/20000  loss 0.1228  0.89 s/step  peak VRAM 9.1 GB  ~0.8 h left
+[03:17:21] step 16800/20000  loss 0.1305  0.89 s/step  peak VRAM 9.1 GB  ~0.8 h left
+[03:18:06] step 16850/20000  loss 0.1175  0.90 s/step  peak VRAM 9.1 GB  ~0.8 h left
+[03:18:51] step 16900/20000  loss 0.1621  0.90 s/step  peak VRAM 9.1 GB  ~0.8 h left
+[03:19:36] step 16950/20000  loss 0.1509  0.90 s/step  peak VRAM 9.1 GB  ~0.8 h left
+[03:20:21] step 17000/20000  loss 0.1774  0.90 s/step  peak VRAM 9.1 GB  ~0.8 h left
+[03:20:39] validation at step 17000: adapter 0.13558  (off 0.13649, linear map 0.13694; better than off)
+[03:21:47] checkpoint + samples at step 17000: outputs\adapter_3.4_samples\main\step17000.png
+[03:22:30] step 17050/20000  loss 0.1325  0.86 s/step  peak VRAM 9.1 GB  ~0.7 h left
+[03:23:15] step 17100/20000  loss 0.1310  0.89 s/step  peak VRAM 9.1 GB  ~0.7 h left
+[03:23:59] step 17150/20000  loss 0.1540  0.88 s/step  peak VRAM 9.1 GB  ~0.7 h left
+[03:24:44] step 17200/20000  loss 0.1415  0.91 s/step  peak VRAM 9.1 GB  ~0.7 h left
+[03:25:29] step 17250/20000  loss 0.1426  0.90 s/step  peak VRAM 9.1 GB  ~0.7 h left
+[03:26:14] step 17300/20000  loss 0.1698  0.90 s/step  peak VRAM 9.1 GB  ~0.7 h left
+[03:26:59] step 17350/20000  loss 0.1485  0.91 s/step  peak VRAM 9.1 GB  ~0.7 h left
+[03:27:45] step 17400/20000  loss 0.1458  0.91 s/step  peak VRAM 9.1 GB  ~0.7 h left
+[03:28:30] step 17450/20000  loss 0.1345  0.91 s/step  peak VRAM 9.1 GB  ~0.6 h left
+[03:29:15] step 17500/20000  loss 0.1516  0.90 s/step  peak VRAM 9.1 GB  ~0.6 h left
+[03:29:34] validation at step 17500: adapter 0.13560  (off 0.13649, linear map 0.13694; better than off)
+[03:30:43] checkpoint + samples at step 17500: outputs\adapter_3.4_samples\main\step17500.png
+[03:31:26] step 17550/20000  loss 0.1225  0.87 s/step  peak VRAM 9.1 GB  ~0.6 h left
+[03:32:10] step 17600/20000  loss 0.1057  0.89 s/step  peak VRAM 9.1 GB  ~0.6 h left
+[03:32:55] step 17650/20000  loss 0.1737  0.89 s/step  peak VRAM 9.1 GB  ~0.6 h left
+[03:33:40] step 17700/20000  loss 0.1281  0.89 s/step  peak VRAM 9.1 GB  ~0.6 h left
+[03:34:25] step 17750/20000  loss 0.1437  0.90 s/step  peak VRAM 9.1 GB  ~0.6 h left
+[03:35:10] step 17800/20000  loss 0.1506  0.90 s/step  peak VRAM 9.1 GB  ~0.5 h left
+[03:35:54] step 17850/20000  loss 0.1901  0.89 s/step  peak VRAM 9.1 GB  ~0.5 h left
+[03:36:39] step 17900/20000  loss 0.1253  0.90 s/step  peak VRAM 9.1 GB  ~0.5 h left
+[03:37:24] step 17950/20000  loss 0.1369  0.89 s/step  peak VRAM 9.1 GB  ~0.5 h left
+[03:38:10] step 18000/20000  loss 0.1370  0.92 s/step  peak VRAM 9.1 GB  ~0.5 h left
+[03:38:29] validation at step 18000: adapter 0.13559  (off 0.13649, linear map 0.13694; better than off)
+[03:39:36] checkpoint + samples at step 18000: outputs\adapter_3.4_samples\main\step18000.png
+[03:40:19] step 18050/20000  loss 0.1448  0.86 s/step  peak VRAM 9.1 GB  ~0.5 h left
+[03:41:04] step 18100/20000  loss 0.1412  0.90 s/step  peak VRAM 9.1 GB  ~0.5 h left
+[03:41:49] step 18150/20000  loss 0.1437  0.90 s/step  peak VRAM 9.1 GB  ~0.5 h left
+[03:42:34] step 18200/20000  loss 0.1483  0.90 s/step  peak VRAM 9.1 GB  ~0.5 h left
+[03:43:19] step 18250/20000  loss 0.1472  0.90 s/step  peak VRAM 9.1 GB  ~0.4 h left
+[03:44:04] step 18300/20000  loss 0.1520  0.91 s/step  peak VRAM 9.1 GB  ~0.4 h left
+[03:44:50] step 18350/20000  loss 0.1581  0.90 s/step  peak VRAM 9.1 GB  ~0.4 h left
+[03:45:35] step 18400/20000  loss 0.1593  0.92 s/step  peak VRAM 9.1 GB  ~0.4 h left
+[03:46:21] step 18450/20000  loss 0.1379  0.91 s/step  peak VRAM 9.1 GB  ~0.4 h left
+[03:47:06] step 18500/20000  loss 0.1388  0.90 s/step  peak VRAM 9.1 GB  ~0.4 h left
+[03:47:25] validation at step 18500: adapter 0.13560  (off 0.13649, linear map 0.13694; better than off)
+[03:48:32] checkpoint + samples at step 18500: outputs\adapter_3.4_samples\main\step18500.png
+[03:49:15] step 18550/20000  loss 0.1743  0.86 s/step  peak VRAM 9.1 GB  ~0.3 h left
+[03:50:00] step 18600/20000  loss 0.1402  0.89 s/step  peak VRAM 9.1 GB  ~0.3 h left
+[03:50:45] step 18650/20000  loss 0.1711  0.91 s/step  peak VRAM 9.1 GB  ~0.3 h left
+[03:51:30] step 18700/20000  loss 0.1279  0.89 s/step  peak VRAM 9.1 GB  ~0.3 h left
+[03:52:14] step 18750/20000  loss 0.1571  0.89 s/step  peak VRAM 9.1 GB  ~0.3 h left
+[03:52:59] step 18800/20000  loss 0.1098  0.90 s/step  peak VRAM 9.1 GB  ~0.3 h left
+[03:53:44] step 18850/20000  loss 0.1346  0.89 s/step  peak VRAM 9.1 GB  ~0.3 h left
+[03:54:28] step 18900/20000  loss 0.1024  0.89 s/step  peak VRAM 9.1 GB  ~0.3 h left
+[03:55:13] step 18950/20000  loss 0.1535  0.90 s/step  peak VRAM 9.1 GB  ~0.3 h left
+[03:55:58] step 19000/20000  loss 0.1212  0.90 s/step  peak VRAM 9.1 GB  ~0.2 h left
+[03:56:17] validation at step 19000: adapter 0.13557  (off 0.13649, linear map 0.13694; better than off)
+[03:57:23] checkpoint + samples at step 19000: outputs\adapter_3.4_samples\main\step19000.png
+[03:58:06] step 19050/20000  loss 0.1410  0.86 s/step  peak VRAM 9.1 GB  ~0.2 h left
+[03:58:51] step 19100/20000  loss 0.1412  0.89 s/step  peak VRAM 9.1 GB  ~0.2 h left
+[03:59:36] step 19150/20000  loss 0.1496  0.90 s/step  peak VRAM 9.1 GB  ~0.2 h left
+[04:00:21] step 19200/20000  loss 0.1617  0.90 s/step  peak VRAM 9.1 GB  ~0.2 h left
+[04:01:06] step 19250/20000  loss 0.1571  0.90 s/step  peak VRAM 9.1 GB  ~0.2 h left
+[04:01:51] step 19300/20000  loss 0.1476  0.89 s/step  peak VRAM 9.1 GB  ~0.2 h left
+[04:02:35] step 19350/20000  loss 0.1217  0.89 s/step  peak VRAM 9.1 GB  ~0.2 h left
+[04:03:20] step 19400/20000  loss 0.1386  0.90 s/step  peak VRAM 9.1 GB  ~0.1 h left
+[04:04:05] step 19450/20000  loss 0.1421  0.90 s/step  peak VRAM 9.1 GB  ~0.1 h left
+[04:04:50] step 19500/20000  loss 0.1347  0.89 s/step  peak VRAM 9.1 GB  ~0.1 h left
+[04:05:09] validation at step 19500: adapter 0.13558  (off 0.13649, linear map 0.13694; better than off)
+[04:06:17] checkpoint + samples at step 19500: outputs\adapter_3.4_samples\main\step19500.png
+[04:06:59] step 19550/20000  loss 0.1515  0.85 s/step  peak VRAM 9.1 GB  ~0.1 h left
+[04:07:43] step 19600/20000  loss 0.1444  0.88 s/step  peak VRAM 9.1 GB  ~0.1 h left
+[04:08:27] step 19650/20000  loss 0.1328  0.88 s/step  peak VRAM 9.1 GB  ~0.1 h left
+[04:09:11] step 19700/20000  loss 0.1461  0.89 s/step  peak VRAM 9.1 GB  ~0.1 h left
+[04:09:56] step 19750/20000  loss 0.1298  0.89 s/step  peak VRAM 9.1 GB  ~0.1 h left
+[04:10:40] step 19800/20000  loss 0.1576  0.89 s/step  peak VRAM 9.1 GB  ~0.0 h left
+[04:11:25] step 19850/20000  loss 0.1320  0.89 s/step  peak VRAM 9.1 GB  ~0.0 h left
+[04:12:10] step 19900/20000  loss 0.1292  0.90 s/step  peak VRAM 9.1 GB  ~0.0 h left
+[04:12:55] step 19950/20000  loss 0.1094  0.90 s/step  peak VRAM 9.1 GB  ~0.0 h left
+[04:13:40] step 20000/20000  loss 0.1430  0.90 s/step  peak VRAM 9.1 GB  ~0.0 h left
+[04:14:00] validation at step 20000: adapter 0.13556  (off 0.13649, linear map 0.13694; better than off)
+[04:15:07] checkpoint + samples at step 20000: outputs\adapter_3.4_samples\main\step20000.png
+[04:15:07] done: 20000 steps, training time 5.90 h on NVIDIA GeForce RTX 3070 Ti Laptop GPU (= 5.90 GPU-hours on this GPU)

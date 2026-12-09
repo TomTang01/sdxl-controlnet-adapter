@@ -1,0 +1,97 @@
+family,model,condition,category,AP,AP50,AP75,CAP,CAP50,OKS,PCK_head,PCK_torso,PCK_arms,PCK_legs,PCK
+sdxl,sdXL_v10VAEFix,on,standing,0.75767,0.93069,0.93069,0.93069,0.93069,0.84053,0.93243,0.9375,0.89062,0.90625,0.91729
+sdxl,sdXL_v10VAEFix,on,bend_over,0.13883,0.40085,0.09406,0.66448,0.73343,0.39318,0.60938,0.375,0.48438,0.28125,0.4375
+sdxl,sdXL_v10VAEFix,on,sitting,0.42056,0.74714,0.35212,0.80541,0.81188,0.61089,0.77273,0.71875,0.70312,0.48438,0.67054
+sdxl,sdXL_v10VAEFix,on,side_view,0.14989,0.41953,0.11441,0.8092,0.82653,0.52228,0.69231,0.67188,0.5625,0.39062,0.57377
+sdxl,sdXL_v10VAEFix,off,standing,0.0,0.0,0.0,1.0,1.0,0.07612,0.0,0.0,0.0,0.0,0.0
+sdxl,sdXL_v10VAEFix,off,bend_over,0.0,0.0,0.0,0.85792,1.0,0.09043,0.125,0.03125,0.03125,0.0,0.04688
+sdxl,sdXL_v10VAEFix,off,sitting,0.0,0.0,0.0,0.92885,1.0,0.22101,0.0303,0.28125,0.15625,0.0,0.11628
+sdxl,sdXL_v10VAEFix,off,side_view,0.0,0.0,0.0,0.91411,1.0,0.03529,0.0,0.0,0.0,0.0,0.0
+sdxl,(civitai)t3xl ver1,on,standing,0.92774,1.0,1.0,1.0,1.0,0.95042,1.0,1.0,0.95312,1.0,0.98872
+sdxl,(civitai)t3xl ver1,on,bend_over,0.42271,0.75006,0.41513,0.92394,0.99592,0.71529,0.96875,0.65625,0.84375,0.51562,0.74609
+sdxl,(civitai)t3xl ver1,on,sitting,0.66215,0.91151,0.7302,0.9896,1.0,0.83466,0.92424,0.90625,0.875,0.75,0.86434
+sdxl,(civitai)t3xl ver1,on,side_view,0.35916,0.68626,0.41584,0.98806,1.0,0.71442,0.92308,0.8125,0.64062,0.6875,0.7582
+sdxl,(civitai)t3xl ver1,off,standing,0.0,0.0,0.0,0.98713,1.0,0.06412,0.0,0.0,0.0,0.0,0.0
+sdxl,(civitai)t3xl ver1,off,bend_over,0.0,0.0,0.0,0.79691,1.0,0.08624,0.15625,0.03125,0.0625,0.0,0.0625
+sdxl,(civitai)t3xl ver1,off,sitting,0.0,0.0,0.0,0.94823,1.0,0.17789,0.15152,0.15625,0.03125,0.0,0.08527
+sdxl,(civitai)t3xl ver1,off,side_view,0.0,0.0,0.0,0.8644,1.0,0.03336,0.0,0.0,0.0,0.0,0.0
+sdxl,CyberRealisticXLPlay_V10.0_FP16,on,standing,0.87796,1.0,1.0,1.0,1.0,0.92304,1.0,1.0,0.95312,0.89062,0.96241
+sdxl,CyberRealisticXLPlay_V10.0_FP16,on,bend_over,0.19501,0.44577,0.18355,0.75459,0.81188,0.48992,0.53125,0.4375,0.5625,0.42188,0.48828
+sdxl,CyberRealisticXLPlay_V10.0_FP16,on,sitting,0.55659,0.8907,0.55363,0.9854,0.99592,0.77834,0.93939,0.92188,0.95312,0.54688,0.84109
+sdxl,CyberRealisticXLPlay_V10.0_FP16,on,side_view,0.19657,0.45652,0.12871,0.93657,1.0,0.56975,0.80769,0.67188,0.5625,0.35938,0.59016
+sdxl,CyberRealisticXLPlay_V10.0_FP16,off,standing,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sdxl,CyberRealisticXLPlay_V10.0_FP16,off,bend_over,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sdxl,CyberRealisticXLPlay_V10.0_FP16,off,sitting,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sdxl,CyberRealisticXLPlay_V10.0_FP16,off,side_view,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sdxl,DreamShaperXL1.0Alpha2_fixedVae_half_00001_,on,standing,0.79918,0.9648,0.9648,0.9648,0.9648,0.90916,1.0,1.0,0.92188,0.92188,0.96241
+sdxl,DreamShaperXL1.0Alpha2_fixedVae_half_00001_,on,bend_over,0.10467,0.2104,0.09158,0.68874,0.76332,0.39875,0.54688,0.375,0.53125,0.21875,0.41797
+sdxl,DreamShaperXL1.0Alpha2_fixedVae_half_00001_,on,sitting,0.40842,0.86733,0.43031,0.93069,0.93069,0.69176,0.87879,0.79688,0.79688,0.59375,0.76744
+sdxl,DreamShaperXL1.0Alpha2_fixedVae_half_00001_,on,side_view,0.13461,0.38076,0.07646,0.72927,0.80281,0.52475,0.71154,0.54688,0.53125,0.46875,0.55738
+sdxl,DreamShaperXL1.0Alpha2_fixedVae_half_00001_,off,standing,0.0,0.0,0.0,0.94792,1.0,0.04945,0.0,0.0,0.0,0.0,0.0
+sdxl,DreamShaperXL1.0Alpha2_fixedVae_half_00001_,off,bend_over,0.0,0.0,0.0,0.72281,1.0,0.07126,0.1875,0.03125,0.0,0.0,0.05469
+sdxl,DreamShaperXL1.0Alpha2_fixedVae_half_00001_,off,sitting,0.0,0.0,0.0,0.91453,1.0,0.12766,0.21212,0.0625,0.03125,0.03125,0.08527
+sdxl,DreamShaperXL1.0Alpha2_fixedVae_half_00001_,off,side_view,0.0,0.0,0.0,0.77238,1.0,0.03601,0.07692,0.0,0.0,0.03125,0.02459
+sdxl,epiCRealismXL-Pure_fix,on,standing,0.80475,1.0,1.0,1.0,1.0,0.89958,1.0,1.0,0.9375,0.89062,0.95865
+sdxl,epiCRealismXL-Pure_fix,on,bend_over,0.34416,0.86733,0.31173,0.96291,1.0,0.64951,0.79688,0.65625,0.82812,0.42188,0.67578
+sdxl,epiCRealismXL-Pure_fix,on,sitting,0.62538,0.99592,0.76419,0.99592,0.99592,0.81124,0.92424,0.89062,0.95312,0.70312,0.86822
+sdxl,epiCRealismXL-Pure_fix,on,side_view,0.32047,0.72353,0.18812,0.85586,0.87129,0.61094,0.82692,0.71875,0.625,0.5,0.65984
+sdxl,epiCRealismXL-Pure_fix,off,standing,0.0,0.0,0.0,0.68713,1.0,0.01548,0.0,0.0,0.0,0.0,0.0
+sdxl,epiCRealismXL-Pure_fix,off,bend_over,0.0,0.0,0.0,0.59455,1.0,0.03397,0.0625,0.0,0.0,0.03125,0.02344
+sdxl,epiCRealismXL-Pure_fix,off,sitting,0.0,0.0,0.0,0.79018,1.0,0.06994,0.0,0.0,0.0,0.0625,0.0155
+sdxl,epiCRealismXL-Pure_fix,off,side_view,0.0,0.0,0.0,0.51813,1.0,0.00861,0.0,0.0,0.0,0.0,0.0
+sdxl,juggernautXL_ragnarok,on,standing,0.85512,1.0,1.0,1.0,1.0,0.91507,1.0,1.0,0.96875,0.96875,0.98496
+sdxl,juggernautXL_ragnarok,on,bend_over,0.20603,0.51935,0.23894,0.72295,0.75248,0.45821,0.59375,0.48438,0.625,0.34375,0.51172
+sdxl,juggernautXL_ragnarok,on,sitting,0.63971,0.90429,0.85479,0.92805,0.93069,0.7836,0.87879,0.89062,0.89062,0.71875,0.84496
+sdxl,juggernautXL_ragnarok,on,side_view,0.19934,0.48354,0.08251,0.78571,0.81188,0.51215,0.67308,0.60938,0.5,0.40625,0.54098
+sdxl,juggernautXL_ragnarok,off,standing,0.0,0.0,0.0,0.82429,1.0,0.03831,0.0,0.0,0.0,0.09375,0.02256
+sdxl,juggernautXL_ragnarok,off,bend_over,0.0,0.0,0.0,0.73102,1.0,0.0259,0.0625,0.0,0.0,0.03125,0.02344
+sdxl,juggernautXL_ragnarok,off,sitting,0.0,0.0,0.0,0.8816,1.0,0.04569,0.0303,0.0,0.0,0.09375,0.03101
+sdxl,juggernautXL_ragnarok,off,side_view,0.0,0.0,0.0,0.65976,1.0,0.03514,0.03846,0.0,0.0,0.0,0.0082
+sdxl_3.4/adapter_s1,sdXL_v10VAEFix,on,standing,0.63254,0.80933,0.6869,0.84604,0.88274,0.88225,1.0,1.0,0.95312,0.98438,0.98496
+sdxl_3.4/adapter_s1,sdXL_v10VAEFix,on,bend_over,0.18032,0.57833,0.15156,0.78197,0.91337,0.5444,0.8125,0.5,0.4375,0.5625,0.57812
+sdxl_3.4/adapter_s1,sdXL_v10VAEFix,on,sitting,0.47464,0.85644,0.42626,1.0,1.0,0.73138,0.92424,0.76562,0.70312,0.6875,0.77132
+sdxl_3.4/adapter_s1,sdXL_v10VAEFix,on,side_view,0.22117,0.58366,0.08581,0.89348,0.90792,0.57117,0.86538,0.59375,0.5625,0.48438,0.61475
+sdxl_3.4/adapter_s1,sdXL_v10VAEFix,off,standing,0.0,0.0,0.0,1.0,1.0,0.07612,0.0,0.0,0.0,0.0,0.0
+sdxl_3.4/adapter_s1,sdXL_v10VAEFix,off,bend_over,0.0,0.0,0.0,0.85792,1.0,0.09043,0.125,0.03125,0.03125,0.0,0.04688
+sdxl_3.4/adapter_s1,sdXL_v10VAEFix,off,sitting,0.0,0.0,0.0,0.92885,1.0,0.22101,0.0303,0.28125,0.15625,0.0,0.11628
+sdxl_3.4/adapter_s1,sdXL_v10VAEFix,off,side_view,0.0,0.0,0.0,0.91411,1.0,0.03529,0.0,0.0,0.0,0.0,0.0
+sdxl_3.4/adapter_s1,(civitai)t3xl ver1,on,standing,0.84373,1.0,1.0,1.0,1.0,0.9115,1.0,1.0,1.0,1.0,1.0
+sdxl_3.4/adapter_s1,(civitai)t3xl ver1,on,bend_over,0.24627,0.6219,0.20077,0.91593,1.0,0.61596,0.82812,0.45312,0.51562,0.67188,0.61719
+sdxl_3.4/adapter_s1,(civitai)t3xl ver1,on,sitting,0.62327,1.0,0.80074,1.0,1.0,0.81774,0.9697,0.78125,0.79688,0.78125,0.83333
+sdxl_3.4/adapter_s1,(civitai)t3xl ver1,on,side_view,0.21511,0.56567,0.11538,0.97082,1.0,0.60877,0.86538,0.57812,0.54688,0.53125,0.61885
+sdxl_3.4/adapter_s1,(civitai)t3xl ver1,off,standing,0.0,0.0,0.0,0.98713,1.0,0.06412,0.0,0.0,0.0,0.0,0.0
+sdxl_3.4/adapter_s1,(civitai)t3xl ver1,off,bend_over,0.0,0.0,0.0,0.79691,1.0,0.08624,0.15625,0.03125,0.0625,0.0,0.0625
+sdxl_3.4/adapter_s1,(civitai)t3xl ver1,off,sitting,0.0,0.0,0.0,0.94823,1.0,0.17789,0.15152,0.15625,0.03125,0.0,0.08527
+sdxl_3.4/adapter_s1,(civitai)t3xl ver1,off,side_view,0.0,0.0,0.0,0.8644,1.0,0.03336,0.0,0.0,0.0,0.0,0.0
+sdxl_3.4/adapter_s1,CyberRealisticXLPlay_V10.0_FP16,on,standing,0.85825,0.98544,0.98544,0.98544,0.98544,0.91849,1.0,1.0,1.0,1.0,1.0
+sdxl_3.4/adapter_s1,CyberRealisticXLPlay_V10.0_FP16,on,bend_over,0.35336,0.63634,0.41749,0.89642,0.93069,0.61686,0.8125,0.51562,0.54688,0.75,0.65625
+sdxl_3.4/adapter_s1,CyberRealisticXLPlay_V10.0_FP16,on,sitting,0.56788,0.87129,0.75248,1.0,1.0,0.77581,0.93939,0.76562,0.73438,0.79688,0.81008
+sdxl_3.4/adapter_s1,CyberRealisticXLPlay_V10.0_FP16,on,side_view,0.3094,0.72335,0.26936,0.98508,1.0,0.65157,0.88462,0.67188,0.70312,0.53125,0.68852
+sdxl_3.4/adapter_s1,CyberRealisticXLPlay_V10.0_FP16,off,standing,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sdxl_3.4/adapter_s1,CyberRealisticXLPlay_V10.0_FP16,off,bend_over,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sdxl_3.4/adapter_s1,CyberRealisticXLPlay_V10.0_FP16,off,sitting,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sdxl_3.4/adapter_s1,CyberRealisticXLPlay_V10.0_FP16,off,side_view,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sdxl_3.4/adapter_s1,DreamShaperXL1.0Alpha2_fixedVae_half_00001_,on,standing,0.7781,1.0,1.0,1.0,1.0,0.8764,1.0,1.0,0.96875,0.96875,0.98496
+sdxl_3.4/adapter_s1,DreamShaperXL1.0Alpha2_fixedVae_half_00001_,on,bend_over,0.1765,0.60792,0.10297,0.83061,0.93069,0.545,0.875,0.45312,0.46875,0.5,0.57422
+sdxl_3.4/adapter_s1,DreamShaperXL1.0Alpha2_fixedVae_half_00001_,on,sitting,0.44712,0.75768,0.55304,1.0,1.0,0.69057,0.9697,0.67188,0.64062,0.67188,0.74031
+sdxl_3.4/adapter_s1,DreamShaperXL1.0Alpha2_fixedVae_half_00001_,on,side_view,0.2067,0.65347,0.08099,0.93129,0.95747,0.5891,0.86538,0.625,0.5,0.48438,0.60656
+sdxl_3.4/adapter_s1,DreamShaperXL1.0Alpha2_fixedVae_half_00001_,off,standing,0.0,0.0,0.0,0.94792,1.0,0.04945,0.0,0.0,0.0,0.0,0.0
+sdxl_3.4/adapter_s1,DreamShaperXL1.0Alpha2_fixedVae_half_00001_,off,bend_over,0.0,0.0,0.0,0.72281,1.0,0.07126,0.1875,0.03125,0.0,0.0,0.05469
+sdxl_3.4/adapter_s1,DreamShaperXL1.0Alpha2_fixedVae_half_00001_,off,sitting,0.0,0.0,0.0,0.91453,1.0,0.12766,0.21212,0.0625,0.03125,0.03125,0.08527
+sdxl_3.4/adapter_s1,DreamShaperXL1.0Alpha2_fixedVae_half_00001_,off,side_view,0.0,0.0,0.0,0.77238,1.0,0.03601,0.07692,0.0,0.0,0.03125,0.02459
+sdxl_3.4/adapter_s1,epiCRealismXL-Pure_fix,on,standing,0.87303,1.0,1.0,1.0,1.0,0.92077,1.0,1.0,0.98438,1.0,0.99624
+sdxl_3.4/adapter_s1,epiCRealismXL-Pure_fix,on,bend_over,0.36574,0.79472,0.25849,0.95064,1.0,0.65479,0.98438,0.54688,0.59375,0.75,0.71875
+sdxl_3.4/adapter_s1,epiCRealismXL-Pure_fix,on,sitting,0.58294,1.0,0.62995,1.0,1.0,0.78944,0.95455,0.8125,0.70312,0.8125,0.82171
+sdxl_3.4/adapter_s1,epiCRealismXL-Pure_fix,on,side_view,0.25083,0.59109,0.17723,0.98172,1.0,0.62702,0.94231,0.65625,0.625,0.48438,0.66393
+sdxl_3.4/adapter_s1,epiCRealismXL-Pure_fix,off,standing,0.0,0.0,0.0,0.68713,1.0,0.01548,0.0,0.0,0.0,0.0,0.0
+sdxl_3.4/adapter_s1,epiCRealismXL-Pure_fix,off,bend_over,0.0,0.0,0.0,0.59455,1.0,0.03397,0.0625,0.0,0.0,0.03125,0.02344
+sdxl_3.4/adapter_s1,epiCRealismXL-Pure_fix,off,sitting,0.0,0.0,0.0,0.79018,1.0,0.06994,0.0,0.0,0.0,0.0625,0.0155
+sdxl_3.4/adapter_s1,epiCRealismXL-Pure_fix,off,side_view,0.0,0.0,0.0,0.51813,1.0,0.00861,0.0,0.0,0.0,0.0,0.0
+sdxl_3.4/adapter_s1,juggernautXL_ragnarok,on,standing,0.85935,1.0,1.0,1.0,1.0,0.91187,1.0,1.0,1.0,1.0,1.0
+sdxl_3.4/adapter_s1,juggernautXL_ragnarok,on,bend_over,0.37024,0.81188,0.27616,0.90797,0.93069,0.64605,0.90625,0.5625,0.60938,0.6875,0.69141
+sdxl_3.4/adapter_s1,juggernautXL_ragnarok,on,sitting,0.54667,0.92327,0.5049,1.0,1.0,0.75981,0.9697,0.8125,0.75,0.75,0.82171
+sdxl_3.4/adapter_s1,juggernautXL_ragnarok,on,side_view,0.17357,0.50654,0.06271,0.9085,0.92698,0.56583,0.86538,0.53125,0.48438,0.46875,0.57377
+sdxl_3.4/adapter_s1,juggernautXL_ragnarok,off,standing,0.0,0.0,0.0,0.82429,1.0,0.03831,0.0,0.0,0.0,0.09375,0.02256
+sdxl_3.4/adapter_s1,juggernautXL_ragnarok,off,bend_over,0.0,0.0,0.0,0.73102,1.0,0.0259,0.0625,0.0,0.0,0.03125,0.02344
+sdxl_3.4/adapter_s1,juggernautXL_ragnarok,off,sitting,0.0,0.0,0.0,0.8816,1.0,0.04569,0.0303,0.0,0.0,0.09375,0.03101
+sdxl_3.4/adapter_s1,juggernautXL_ragnarok,off,side_view,0.0,0.0,0.0,0.65976,1.0,0.03514,0.03846,0.0,0.0,0.0,0.0082

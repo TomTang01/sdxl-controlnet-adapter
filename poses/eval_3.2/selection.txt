@@ -1,0 +1,43 @@
+# Keep 8 per category: delete the other lines (or put # in front), then run
+#   .venv\Scripts\python evaluation\pose_set_step2.py
+# Look at candidates/contact_<category>.png to choose.
+
+# standing
+standing_01
+standing_02
+standing_03
+standing_04
+standing_05
+standing_06
+standing_07
+standing_10
+
+# bend_over
+bend_over_01
+bend_over_03
+bend_over_04
+bend_over_05
+bend_over_08
+bend_over_09
+bend_over_13
+bend_over_15
+
+# sitting
+sitting_03
+sitting_04
+sitting_05
+sitting_06
+sitting_10
+sitting_11
+sitting_13
+sitting_15
+
+# side_view
+side_view_01
+side_view_03
+side_view_05
+side_view_06
+side_view_07
+side_view_08
+side_view_09
+side_view_13

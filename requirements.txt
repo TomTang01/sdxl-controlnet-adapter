@@ -1,0 +1,12 @@
+# PyTorch (CUDA build) is installed separately by setup.bat
+diffusers
+transformers
+accelerate
+safetensors
+huggingface_hub
+tqdm
+pillow
+ipykernel
+notebook
+scipy            # pose detector (detect_poses.py)
+matplotlib       # plots (metrics.py)

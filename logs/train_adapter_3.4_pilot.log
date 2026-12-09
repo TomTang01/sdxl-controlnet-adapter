@@ -1,0 +1,17 @@
+[18:14:51] === run 'pilot': 300 steps, lr 0.0001, accum 4, start zero, unet fp8 False, device NVIDIA GeForce RTX 3070 Ti Laptop GPU
+[18:14:51] data: 4000 train / 200 val photos at 768x1152
+[18:15:01] models loaded in 10 s; adapter 7.0 M trainable parameters; VRAM 5.7 GB
+[18:15:29] validation baselines (28 s): off 0.13649, linear map 0.13694
+[18:16:25] ControlNet-off sample images in 56 s
+[18:17:08] step 50/300  loss 0.1266  0.86 s/step  peak VRAM 6.4 GB  ~0.1 h left
+[18:17:49] step 100/300  loss 0.1172  0.83 s/step  peak VRAM 6.4 GB  ~0.0 h left
+[18:18:07] validation at step 100: adapter 0.13646  (off 0.13649, linear map 0.13694; better than off)
+[18:18:51] step 150/300  loss 0.1548  1.24 s/step  peak VRAM 6.4 GB  ~0.1 h left
+[18:19:37] step 200/300  loss 0.1118  0.92 s/step  peak VRAM 6.4 GB  ~0.0 h left
+[18:19:56] validation at step 200: adapter 0.13618  (off 0.13649, linear map 0.13694; better than off)
+[18:20:45] step 250/300  loss 0.1656  1.37 s/step  peak VRAM 6.4 GB  ~0.0 h left
+[18:21:35] step 300/300  loss 0.1463  1.00 s/step  peak VRAM 6.4 GB  ~0.0 h left
+[18:21:55] validation at step 300: adapter 0.13599  (off 0.13649, linear map 0.13694; better than off)
+[18:23:06] checkpoint + samples at step 300: outputs\adapter_3.4_samples\pilot\step00300.png
+[18:23:06] done: 300 steps, training time 0.11 h on NVIDIA GeForce RTX 3070 Ti Laptop GPU (= 0.11 GPU-hours on this GPU)
+[18:23:06] PILOT: 1.00 s/step -> a 5,000-step run would take ~1.4 h; peak VRAM 6.5 GB
